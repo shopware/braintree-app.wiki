@@ -8,6 +8,6 @@ The app adds the "Braintree" payment method to Shopware shops, allowing merchant
 
 **Quick links:**
 
-- [1. Getting started](./1.%20Getting%20started.md)
-- [2. Fraud Protection Advanced](./2.%20Fraud%20Protection%20Advanced.md)
+- [1. Getting started](https://github.com/shopware/braintree-app/wiki/1.-Getting-started)
+- [2. Fraud Protection Advanced](https://github.com/shopware/braintree-app/wiki/2.-Fraud-Protection-Advanced)
   
